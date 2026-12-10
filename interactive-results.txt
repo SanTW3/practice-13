@@ -1,0 +1,17 @@
+Введите путь к CSV-файлу (например, data/sample.csv) или exit:
+OK line=3 Booking[id=INT-3, roomId=R1, start=2026-10-01T10:00, end=2026-10-01T11:00]
+OK line=4 Booking[id=INT-4, roomId=R1, start=2026-10-01T11:00, end=2026-10-01T12:00]
+OK line=5 Booking[id=INT-5, roomId=R2, start=2026-10-01T09:00, end=2026-10-01T09:30]
+OK line=6 Booking[id=INT-6, roomId=R1, start=2026-10-01T15:00, end=2026-10-01T15:15]
+OK line=7 Booking[id=INT-7, roomId=R1, start=2026-10-01T16:00, end=2026-10-02T00:00]
+FAIL line=9 R1: end must be after start
+FAIL line=10 R1: end must be after start
+FAIL line=12 R2: duration must be between 10 minutes and 8 hours
+FAIL line=13 R2: duration must be between 10 minutes and 8 hours
+FAIL line=15 R5: booking cannot start in the past
+FAIL line=17 R3: room is not available
+OK line=19 Booking[id=INT-19, roomId=R2, start=2026-10-01T10:00, end=2026-10-01T10:10]
+OK line=20 Booking[id=INT-20, roomId=R2, start=2026-10-01T11:00, end=2026-10-01T11:14]
+FAIL line=21 R2: duration must be between 10 minutes and 8 hours
+OK line=22 Booking[id=INT-22, roomId=R2, start=2026-10-02T09:00, end=2026-10-02T10:00]
+SUMMARY OK=8 FAIL=7 R1(2026-10-01)=4 R2(2026-10-01)=3 R2(2026-10-02)=1

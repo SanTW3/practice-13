@@ -1,0 +1,46 @@
+PASS unit/1
+PASS unit/2
+PASS unit/3
+PASS unit/4
+PASS unit/5
+PASS unit/6
+PASS unit/7
+PASS unit/8
+PASS unit/9
+PASS unit/10
+PASS unit/11
+PASS unit/12
+PASS unit/13
+PASS unit/14
+PASS unit/15
+PASS unit/16
+PASS unit/17
+PASS unit/18
+PASS unit/19
+PASS unit/20
+PASS unit/21
+PASS unit/22
+PASS unit/23
+PASS unit/24
+PASS unit/25
+PASS unit/26
+PASS unit/27
+PASS data/row1 [OK]
+PASS data/row2 [OK]
+PASS data/row3 [OK]
+PASS data/row4 [OK]
+PASS data/row5 [OK]
+PASS data/row6 [FAIL (R1: end must be after start)]
+PASS data/row7 [FAIL (R1: end must be after start)]
+PASS data/row8 [FAIL (R2: duration must be between 10 minutes and 8 hours)]
+PASS data/row9 [FAIL (R2: duration must be between 10 minutes and 8 hours)]
+PASS data/row10 [FAIL (R5: booking cannot start in the past)]
+PASS data/row11 [FAIL (R3: room is not available)]
+PASS data/row12 [OK]
+PASS data/row13 [OK]
+PASS data/row14 [FAIL (R2: duration must be between 10 minutes and 8 hours)]
+PASS data/row15 [OK]
+PASS data/summary
+PASS data/countR1
+PASS data/countR2
+TOTAL PASS=45 FAIL=0

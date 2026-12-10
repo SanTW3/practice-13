@@ -1,0 +1,14 @@
+digraph C {
+    graph [rankdir=TB, bgcolor="white", pad=0.3, nodesep=0.45, ranksep=0.55];
+    node [shape=record, style="filled", fontname="Arial", fontsize=12, color="#2F5597", fillcolor="#F7FBFF", margin="0.18,0.12"];
+    edge [fontname="Arial", fontsize=11, color="#555555"];
+
+    SelfCheck [label="{SelfCheck|- DEFAULT_NOW: LocalDateTime\l|+ main(String[]): void\l- runDataDriven(Path): void\l- interactive(): void\l}", fillcolor="#EEF4F8"];
+    Service [label="{BookingService|- repo: BookingRepository\l- MIN_DURATION: Duration (10m, вар. 21)\l- MAX_DURATION: Duration (8h)\l|+ BookingService(BookingRepository)\l+ book(String, String, LocalDateTime, LocalDateTime, LocalDateTime): Booking\l+ isAvailable(String, LocalDateTime, LocalDateTime): boolean\l~ overlaps(Booking, LocalDateTime, LocalDateTime): boolean\l+ addBookingsCount(String, LocalDate): int\l- validateInterval(LocalDateTime, LocalDateTime, LocalDateTime): void\l}", fillcolor="#EAF2F8"];
+    Repo [label="{BookingRepository|- data: List\<Booking\>\l|+ save(Booking): void\l+ findByRoom(String): List\<Booking\>\l}"];
+    Booking [label="{Booking (record)|- id: String\l- roomId: String\l- start: LocalDateTime\l- end: LocalDateTime\l|+ duration(): Duration\l}"];
+
+    SelfCheck -> Service [label="uses", style=dashed, arrowhead=open];
+    Service -> Repo [label="1", arrowtail=odiamond, dir=both];
+    Repo -> Booking [label="0..*", arrowtail=odiamond, dir=both];
+}
